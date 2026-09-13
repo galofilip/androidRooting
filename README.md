@@ -29,7 +29,7 @@ Before you begin, ensure your phone meets the following criteria:
 ### B. Bootloader Warning Menu
 1. Connect your Samsung phone to another device using a USB cable. (You can use another phone or a PC, though a PC is highly recommended).
 
-> **Note:** If you are connecting to another phone, make sure the phone you are trying to root is the one that is actively charging from the other.
+   > **Note:** If you are connecting to another phone, make sure the phone you are trying to root is the one that is actively charging from the other.
 
 2. Restart your Samsung phone. The moment the Samsung logo disappears, **press and hold** the Volume Up and Volume Down buttons simultaneously.
 3. You will enter the bootloader warning menu (it has a light blue background). You can now release the volume buttons.
@@ -58,7 +58,7 @@ Odin is the desktop software used to flash the root files onto your phone.
 ### C. Your Phone's Firmware (On PC)
 1. On your PC, go to [Samfw.com](https://samfw.com/).
 2. Enter your phone's exact model code, choose your country, and select your Android version. *(If you are unsure which file to pick, consult an AI or a forum).*
-3. Download the firmware using your preferred method (Google Drive is usually the most reliable but i may be wrong). You may need to allow pop-ups or permissions for the download to start.
+3. Download the firmware using your preferred method (Google Drive is usually the most reliable, though I could be wrong). You may need to allow pop-ups or permissions for the download to start.
 4. Once downloaded, extract the firmware folder on your PC.
 
 ---
@@ -102,13 +102,12 @@ Odin is the desktop software used to flash the root files onto your phone.
 
 3. Click **Start** in Odin. 
 4. Odin will flash your phone. After about 5 minutes, it should display **"PASS!"** in green.
-5. Your phone will restart automatically to the setup screen. 
+5. Your phone will restart automatically to a Recovery Mode screen. That is okay! You now need to perform a factory reset from that menu. This will take about 5 more minutes and then bring you to the setup screen again.
 
-> **⚠️ TROUBLESHOOTING:**
-> If the phone boots into a weird Recovery Mode screen, it means the downloaded firmware was incorrect, or a step was missed. You will need to factory reset the phone from that menu and repeat the entire process with the correct firmware (or retry carefully to ensure no mistakes are made).
+   > **Note:** Depending on your phone model and Android version, Magisk may require some additional setup or permission steps after you finish the initial phone setup screen. Don't worry—the general steps after flashing remain the same.
+
+6. After completing the setup screen, open the Magisk app (if it was deleted during the flash, simply download and install the APK again). Magisk may ask to install "Additional Setup Required"—allow it to do so and let the phone reboot if needed.
 
 ### C. Verify Root Access
-1. Complete the Android setup on your phone.
-2. Open the **Magisk** app. (If it was deleted during the flash, simply download and install the APK again).
-3. Magisk may ask to install "Additional Setup Required"—allow it to do so and let the phone reboot if needed.
-4. Once done, look at the tabs at the bottom of the Magisk app. If you see a tab called **"Superuser"**, and it lets you open it, your phone is successfully rooted! :)
+1. Once done, return to the Magisk app and look at the tabs at the bottom. If you see a tab called **"Superuser"** and it lets you open it, your phone is successfully rooted! :)
+2. That tab is where you will choose which apps are granted superuser privileges (full control).
