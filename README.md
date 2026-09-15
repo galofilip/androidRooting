@@ -11,7 +11,7 @@
 Before you begin, ensure your phone meets the following criteria:
 *   **Carrier:** Non-US and Non-Canada carrier models only.
 *   **Software:** One UI version below 8.0.
-*   **Processor:** Non-MediaTek chipsets (enter your phone's model number on [GSMArena](https://www.gsmarena.com/) to check).
+*   **Processor:** Non-MediaTek chipsets(specifically: MediaTek Helio G99, MediaTek Dimensity 6100+ and 6300)(enter your phone's model number on [GSMArena](https://www.gsmarena.com/) to check).
 *   **OS:** Android 9 through Android 14.
 
 ---
