@@ -3,8 +3,10 @@
 
 > **⚠️ IMPORTANT:**
 > This method is accurate as of this repository's latest update. If more than six months have passed since the last update, please verify with an AI assistant or online forums to ensure this method still works.
-> additinaly this method uses magisk 30.7 if you want to use a later version you can or use this method and then update in the magisk app(this way might give you some trouble with updateing) or try to find anoter method online
-> lastlly i tried this method only with a52 and a32 but it should work with any samsung phone or android
+
+> additinaly this method uses magisk 30.7 if you want to use a later version you can or use this method and then update in the magisk app(this way might give you some trouble with updateing) or try to find anoter method online.
+
+> lastlly i tried this method only with a52 and a32 but it should work with any samsung phone or android.
 
 ## Requirements
 
